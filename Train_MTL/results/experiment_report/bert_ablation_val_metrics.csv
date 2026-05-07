@@ -1,0 +1,9 @@
+dir,eval_acc,eval_f1_macro,eval_f1_weighted,best_metric
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_cause_baseline,0.35433333333333333,0.10465173517105586,0.18540799081138729,0.10465173517105586
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_cause_cls_pool,0.35433333333333333,0.10465173517105586,0.18540799081138729,0.10465173517105586
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_cause_linear_head,0.35433333333333333,0.10465173517105586,0.18540799081138729,0.10465173517105586
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_cause_no_encoder,0.18583333333333332,0.06268446943078004,0.05824431951276645,0.06268446943078004
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_severity_baseline,0.22916666666666666,0.12429378531073444,0.08545197740112993,0.12429378531073444
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_severity_cls_pool,0.22916666666666666,0.12429378531073444,0.08545197740112993,0.12429378531073444
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_severity_linear_head,0.738,0.28308400460299193,0.6267479861910242,0.28308400460299193
+C:\Users\86139\Desktop\Train_MTL\checkpoints_bert_ablation_quick\bert_severity_no_encoder,0.22916666666666666,0.12429378531073444,0.08545197740112993,0.12429378531073444

@@ -1,0 +1,11 @@
+{
+  "checkpoint_dir": "c:/Users/86139/Desktop/Train_MTL/checkpoints_bert/severity/checkpoint-13243",
+  "task": "severity",
+  "split": "val",
+  "num_labels": 3,
+  "acc": 0.7379370233330816,
+  "precision_weighted": 0.5445510504056891,
+  "recall_weighted": 0.7379370233330816,
+  "f1_weighted": 0.6266637318783029,
+  "f1_macro": 0.2830701049292868
+}
